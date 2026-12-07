@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/anime-header-v5.svg?v=1" alt="Banner estilo anime pictorico: la orilla de una playa tranquila con mar turquesa, palmeras de hojas detalladas y luz dorada" width="100%">
+  <img src="assets/fluid-header.svg?v=1" alt="Banner oscuro tipo universo con fluidos luminosos estilo lampara de lava" width="100%">
 </p>
 
 <div align="center">
@@ -24,7 +24,7 @@
 </div>
 
 <br>
-<p align="center"><img src="assets/anime-divider.svg?v=1" alt="Divisor decorativo" width="100%"></p>
+<p align="center"><img src="assets/fluid-divider.svg?v=1" alt="Divisor decorativo" width="100%"></p>
 
 ---
 
@@ -37,20 +37,20 @@
 > -  Stack que uso a diario: **TypeScript, Python, React, Node.js** y herramientas de visión artificial con **YOLO / OpenCV**.
 
 <br>
-<p align="center"><img src="assets/anime-divider.svg?v=1" alt="Divisor decorativo" width="100%"></p>
+<p align="center"><img src="assets/fluid-divider.svg?v=1" alt="Divisor decorativo" width="100%"></p>
 
 ---
 
 ###  STACK TECNOLÓGICO
 
-<p align="center"><img src="assets/tech-lenguajes-2.svg?v=1" alt="TypeScript, JavaScript, Python, Java, C++, C, HTML5 y CSS3" width="100%"></p>
+<p align="center"><img src="assets/tech-lenguajes-3.svg?v=1" alt="TypeScript, JavaScript, Python, Java, C++, C, HTML5 y CSS3" width="100%"></p>
 <br>
-<p align="center"><img src="assets/tech-frameworks-2.svg?v=1" alt="React, Node.js, Vite, Tailwind CSS y FastAPI" width="100%"></p>
+<p align="center"><img src="assets/tech-frameworks-3.svg?v=1" alt="React, Node.js, Vite, Tailwind CSS y FastAPI" width="100%"></p>
 <br>
-<p align="center"><img src="assets/tech-datos-ia-2.svg?v=1" alt="Supabase, PostgreSQL, OpenCV, YOLO, Q-Learning, Kaggle y Google Colab" width="100%"></p>
+<p align="center"><img src="assets/tech-datos-ia-3.svg?v=1" alt="Supabase, PostgreSQL, OpenCV, YOLO, Q-Learning, Kaggle y Google Colab" width="100%"></p>
 
 <br>
-<p align="center"><img src="assets/anime-divider.svg?v=1" alt="Divisor decorativo" width="100%"></p>
+<p align="center"><img src="assets/fluid-divider.svg?v=1" alt="Divisor decorativo" width="100%"></p>
 
 ---
 
@@ -106,7 +106,7 @@
 </div>
 
 <br>
-<p align="center"><img src="assets/anime-divider.svg?v=1" alt="Divisor decorativo" width="100%"></p>
+<p align="center"><img src="assets/fluid-divider.svg?v=1" alt="Divisor decorativo" width="100%"></p>
 
 ---
 
