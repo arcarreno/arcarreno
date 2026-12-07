@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="44" viewBox="0 0 960 44" role="img" aria-label="Divisor decorativo fluido">
+  <defs>
+    <linearGradient id="divFluido" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="0.48" stop-color="#a855f7"/>
+      <stop offset="0.72" stop-color="#ff2e9a"/>
+      <stop offset="0.88" stop-color="#ff9a3d" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ff9a3d" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="goo-div" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur"/>
+      <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 24 -11" result="goo"/>
+      <feComposite in="SourceGraphic" in2="goo" operator="atop"/>
+    </filter>
+    <clipPath id="divClip"><rect width="960" height="44"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#divClip)">
+    <!-- Ondas fluidas -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;240 0" dur="6s" repeatCount="indefinite"/>
+      <path d="M-240,22 C-220,15 -200,15 -180,22 C-160,29 -140,29 -120,22 C-100,15 -80,15 -60,22 C-40,29 -20,29 0,22 C20,15 40,15 60,22 C80,29 100,29 120,22 C140,15 160,15 180,22 C200,29 220,29 240,22 C260,15 280,15 300,22 C320,29 340,29 360,22 C380,15 400,15 420,22 C440,29 460,29 480,22 C500,15 520,15 540,22 C560,29 580,29 600,22 C620,15 640,15 660,22 C680,29 700,29 720,22 C740,15 760,15 780,22 C800,29 820,29 840,22 C860,15 880,15 900,22 C920,29 940,29 960,22 C980,15 1000,15 1020,22 C1040,29 1060,29 1080,22 C1100,15 1120,15 1140,22 C1160,29 1180,29 1200,22" fill="none" stroke="url(#divFluido)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-240,26 C-220,21 -200,21 -180,26 C-160,31 -140,31 -120,26 C-100,21 -80,21 -60,26 C-40,31 -20,31 0,26 C20,21 40,21 60,26 C80,31 100,31 120,26 C140,21 160,21 180,26 C200,31 220,31 240,26 C260,21 280,21 300,26 C320,31 340,31 360,26 C380,21 400,21 420,26 C440,31 460,31 480,26 C500,21 520,21 540,26 C560,31 580,31 600,26 C620,21 640,21 660,26 C680,31 700,31 720,26 C740,21 760,21 780,26 C800,31 820,31 840,26 C860,21 880,21 900,26 C920,31 940,31 960,26 C980,21 1000,21 1020,26 C1040,31 1060,31 1080,26 C1100,21 1120,21 1140,26 C1160,31 1180,31 1200,26" fill="none" stroke="#a855f7" stroke-opacity="0.4" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <g opacity="0.8">
+      <animateTransform attributeName="transform" type="translate" values="240 0;0 0" dur="9s" repeatCount="indefinite"/>
+      <path d="M-240,19 C-220,15 -200,15 -180,19 C-160,23 -140,23 -120,19 C-100,15 -80,15 -60,19 C-40,23 -20,23 0,19 C20,15 40,15 60,19 C80,23 100,23 120,19 C140,15 160,15 180,19 C200,23 220,23 240,19 C260,15 280,15 300,19 C320,23 340,23 360,19 C380,15 400,15 420,19 C440,23 460,23 480,19 C500,15 520,15 540,19 C560,23 580,23 600,19 C620,15 640,15 660,19 C680,23 700,23 720,19 C740,15 760,15 780,19 C800,23 820,23 840,19 C860,15 880,15 900,19 C920,23 940,23 960,19 C980,15 1000,15 1020,19 C1040,23 1060,23 1080,19 C1100,15 1120,15 1140,19 C1160,23 1180,23 1200,19" fill="none" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Burbujas de lava -->
+    <g filter="url(#goo-div)" opacity="0.95">
+        <circle cx="300" cy="22" r="8" fill="#a855f7">
+          <animate attributeName="cx" values="300;520;300" dur="8s" begin="0s" repeatCount="indefinite"/>
+          <animate attributeName="cy" values="22;13;22" dur="11.44s" begin="0s" repeatCount="indefinite"/>
+          <animate attributeName="r" values="8;9.44;8" dur="4.96s" begin="0s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="660" cy="22" r="8" fill="#ff2e9a">
+          <animate attributeName="cx" values="660;440;660" dur="9s" begin="-4.3s" repeatCount="indefinite"/>
+          <animate attributeName="cy" values="22;30;22" dur="12.87s" begin="-3.01s" repeatCount="indefinite"/>
+          <animate attributeName="r" values="8;9.44;8" dur="5.58s" begin="-4.3s" repeatCount="indefinite"/>
+        </circle>
+    </g>
+  </g>
+
+  <!-- Destello central -->
+  <circle cx="480" cy="22" r="3" fill="#ffffff">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <g transform="translate(120,10) scale(0.94)"><path d="M0,-6 Q1,-1 6,0 Q1,1 0,6 Q-1,1 -6,0 Q-1,-1 0,-6 Z" fill="#dceeff"><animate attributeName="opacity" values="0;0.95;0.1;0" dur="2.8s" begin="0s" repeatCount="indefinite"/></path></g>
+    <g transform="translate(420,34) scale(0.62)"><path d="M0,-6 Q1,-1 6,0 Q1,1 0,6 Q-1,1 -6,0 Q-1,-1 0,-6 Z" fill="#dceeff"><animate attributeName="opacity" values="0;0.95;0.1;0" dur="3.5s" begin="-1.3s" repeatCount="indefinite"/></path></g>
+    <g transform="translate(540,8) scale(0.7)"><path d="M0,-6 Q1,-1 6,0 Q1,1 0,6 Q-1,1 -6,0 Q-1,-1 0,-6 Z" fill="#dceeff"><animate attributeName="opacity" values="0;0.95;0.1;0" dur="4.2s" begin="-2.6s" repeatCount="indefinite"/></path></g>
+    <g transform="translate(700,36) scale(0.66)"><path d="M0,-6 Q1,-1 6,0 Q1,1 0,6 Q-1,1 -6,0 Q-1,-1 0,-6 Z" fill="#dceeff"><animate attributeName="opacity" values="0;0.95;0.1;0" dur="4.9s" begin="-3.9s" repeatCount="indefinite"/></path></g>
+    <g transform="translate(880,12) scale(0.92)"><path d="M0,-6 Q1,-1 6,0 Q1,1 0,6 Q-1,1 -6,0 Q-1,-1 0,-6 Z" fill="#dceeff"><animate attributeName="opacity" values="0;0.95;0.1;0" dur="5.6s" begin="-5.2s" repeatCount="indefinite"/></path></g>
+  </g>
+</svg>
